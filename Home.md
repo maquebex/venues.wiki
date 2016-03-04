@@ -5,4 +5,4 @@ Hyperlocal services used include -
 
 * Foursquare
 * Eventful
-* Krumbs
+* Krumbs SDK
